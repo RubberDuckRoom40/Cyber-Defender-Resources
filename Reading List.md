@@ -10,5 +10,8 @@
 <li>Cult of the Dead Cow: How the Original Hacking Supergroup Might Just Save the World, Joseph Menn. https://www.goodreads.com/book/show/42283862-cult-of-the-dead-cow</li>
 <li>Cyber War Will Not Take Place, Thomas Rid. https://www.goodreads.com/book/show/17690700-cyber-war-will-not-take-place </li>
 <li>Dark Territory: The Secret History of Cyber War, Fred Kaplan. https://www.goodreads.com/book/show/25814289-dark-territory </li>
-
+<li>Dear Hacker: Letters to the Editor of 2600, Emmanuel Goldstein. https://www.goodreads.com/book/show/8452718-dear-hacker</li>
+<li>Future Crimes, Marc Goodman. https://www.goodreads.com/book/show/22318398-future-crimes</li>
+<li>Ghost in the Wires: My Adventures as the World's Most Wanted Hacker, Kevin D. Mitnick, Steve Wozniak (Foreword), William L. Simon (Primary Contributor). https://www.goodreads.com/book/show/10256723-ghost-in-the-wires</li>
+  
 </ol>
