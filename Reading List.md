@@ -2,6 +2,7 @@
 
 >This is a non-exhaustive list of cybersecurity and cybersecurity-related books that are recommended reading for cyber defenders, pen-testers, and other professionals in the cybersecurity field.
 >This list is in no particular order - other than alphabetical based on title name.
+>*Audiobooks may be available for some of these titles.*
 <ol>
 <li>American Kingpin: The Epic Hunt for the Criminal Mastermind Behind the Silk Road, Nick Bilton. https://www.goodreads.com/book/show/31920777-american-kingpin </li>
 <li>The Art of Invisibility: The World's Most Famous Hacker Teaches You How to Be Safe in the Age of Big Brother and Big Data, Kevin D. Mitnick, Robert Vamosi (Co-author). https://www.goodreads.com/book/show/30363785-the-art-of-invisibility</li>
