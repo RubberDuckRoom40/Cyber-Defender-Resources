@@ -5,5 +5,9 @@
 <li>American Kingpin: The Epic Hunt for the Criminal Mastermind Behind the Silk Road, Nick Bilton. https://www.goodreads.com/book/show/31920777-american-kingpin </li>
 <li>The Art of Invisibility: The World's Most Famous Hacker Teaches You How to Be Safe in the Age of Big Brother and Big Data, Kevin D. Mitnick, Robert Vamosi (Co-author). https://www.goodreads.com/book/show/30363785-the-art-of-invisibility</li>
 <li>Countdown to Zero Day: Stuxnet and the Launch of the World's First Digital Weapon, Kim Zetter. https://www.goodreads.com/book/show/18465875-countdown-to-zero-day</li>
+<li>The Cuckoo's Egg: Tracking a Spy Through the Maze of Computer Espionage, Clifford Stoll. https://www.goodreads.com/book/show/18154.The_Cuckoo_s_Egg</li>
+<li>Cult of the Dead Cow: How the Original Hacking Supergroup Might Just Save the World, Joseph Menn. https://www.goodreads.com/book/show/42283862-cult-of-the-dead-cow</li>
+<li>Cyber War Will Not Take Place, Thomas Rid. https://www.goodreads.com/book/show/17690700-cyber-war-will-not-take-place </li>
+<li>Dark Territory: The Secret History of Cyber War, Fred Kaplan. https://www.goodreads.com/book/show/25814289-dark-territory </li>
 
 </ol>
